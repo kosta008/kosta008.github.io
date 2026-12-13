@@ -39,6 +39,7 @@ const games = [
 
 const labels = {
   ru: {
+    light: 'Включить светлую тему', dark: 'Включить тёмную тему',
     random: 'Случайная игра', genre: 'Жанры игр', all: 'Все', action: 'Экшен', puzzle: 'Головоломки',
     arcade: 'Аркады', play: 'Играть', menu: 'Меню', close: 'Закрыть',
     more: 'Показать все игры', less: 'Свернуть каталог', ads: 'Перед игрой Playgama может показать рекламу.',
@@ -46,6 +47,7 @@ const labels = {
     yandex: 'Яндекс Игры'
   },
   en: {
+    light: 'Switch to light mode', dark: 'Switch to dark mode',
     title: 'SoManyGames — Game Studio',
     description: 'Meet SoManyGames and play our arcade games, puzzles and adventures in your browser.',
     home: 'Home', games: 'Games', about: 'Our studio', random: 'Random game', headline: 'We make games',
@@ -137,8 +139,29 @@ function renderGames() {
   updatePreview();
 }
 
+const themeButton = $('#theme');
+const nextTheme = () => document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+
+function updateThemeLabel() {
+  themeButton.title = labels[lang][nextTheme()];
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+
+themeButton.addEventListener('click', () => {
+  themeChoice = nextTheme();
+  try { localStorage.setItem(themeKey, themeChoice); } catch { /* Session only. */ }
+  applyTheme();
+  updateThemeLabel();
+});
+systemDark.addEventListener('change', () => {
+  if (themeChoice) return;
+  applyTheme();
+  updateThemeLabel();
+});
+
 function applyLanguage() {
   const dict = labels[lang];
+  updateThemeLabel();
   document.documentElement.lang = lang;
   document.title = dict.title;
   meta.content = dict.description;

@@ -8,7 +8,19 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/touch.png">
-  <link rel="preload" href="assets/sky.webp" as="image">
+  <script>
+    // Choose the sky before the first paint, even if storage is unavailable.
+    const themeKey = 'somanygames-theme';
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    let themeChoice;
+    try { themeChoice = localStorage.getItem(themeKey); } catch {}
+    function applyTheme() {
+      const dark = themeChoice ? themeChoice === 'dark' : systemDark.matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#151634' : '#ffffff';
+    }
+    applyTheme();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
 </head>
@@ -36,6 +48,10 @@
         <a href="#about" data-text="about">О студии</a>
       </nav>
       <div class="tools">
+        <button id="theme" type="button" aria-label="Включить тёмную тему">
+          <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><path fill="currentColor" stroke="none" d="m17 1 1.4 4.1L22.5 6.5l-4.1 1.4L17 12l-1.4-4.1-4.1-1.4 4.1-1.4Z"/></svg>
+          <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor" stroke="none"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
         <label class="language">
           <svg class="icon"><use href="#world"/></svg>
           <span id="language-name">RU</span>
@@ -78,7 +94,7 @@
     </section>
     <section id="about">
       <div class="wrap studio">
-        <img src="assets/studio.webp" alt="" width="1100" height="733" loading="lazy">
+        <div class="studio-art" aria-hidden="true"></div>
         <div>
           <h2 data-text="aboutTitle">Мы — SoManyGames</h2>
           <p data-text="story">Мы делаем браузерные игры. Нам нравится, когда для первого хода хватает одного касания, а над следующим уже хочется подумать.</p>
