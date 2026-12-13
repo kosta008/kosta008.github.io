@@ -1,30 +1,84 @@
-Nextbots Backrooms Sandbox
-https://yandex.ru/games/developer/92985#app=335063
-https://s3.eponesh.com/games/17434/v14/
+SoManyGames
+https://playgama.com/developer/5677
+https://yandex.ru/games/developer/92985
 
-Noobik Obby Parkour
-https://yandex.ru/games/developer/92985#app=247696
-https://s3.eponesh.com/games/17550/v26/
-
-Money Collector
-https://yandex.ru/games/developer/92985#app=356320
-https://s3.eponesh.com/games/17905/v5/
+Noobik Obbi: Platform Parkour!
+https://playgama.com/game/noobik-obbi-platform-parkour
+https://playgama.com/export/game/noobik-obbi-platform-parkour
+https://yandex.ru/games/app/247696
 
 Bolts and Nuts
-https://yandex.ru/games/developer/92985#app=263779
-https://s3.eponesh.com/games/14571/v16/
+https://playgama.com/game/bolts-and-nuts
+https://playgama.com/export/game/bolts-and-nuts
+https://yandex.ru/games/app/263779
+
+JigPuzzle: Put Puzzle Pieces Together
+https://playgama.com/game/jigpuzzle-put-puzzle-pieces-together
+https://playgama.com/export/game/jigpuzzle-put-puzzle-pieces-together
+https://yandex.ru/games/app/485723
+
+Balls Bounce - Merge & Bounce!
+https://playgama.com/game/balls-bounce--merge--bounce
+https://playgama.com/export/game/balls-bounce--merge--bounce
+https://yandex.ru/games/app/356320
+
+Parkour Obby: Only Up
+https://playgama.com/game/parkour-obby-only-up
+https://playgama.com/export/game/parkour-obby-only-up
+
+Jelly Cubes
+https://playgama.com/game/jelly-cubes
+https://playgama.com/export/game/jelly-cubes
+
+Bubble Shooter in 2048!
+https://playgama.com/game/bubble-shooter-in-2048
+https://playgama.com/export/game/bubble-shooter-in-2048
+https://yandex.ru/games/app/472618
+
+Deconstruct Cube: Create Hotel
+https://playgama.com/game/deconstruct-cube-create-hotel
+https://playgama.com/export/game/deconstruct-cube-create-hotel
+
+99 Nights in the Scary Forest!
+https://playgama.com/game/99-nights-in-the-scary-forest
+https://playgama.com/export/game/99-nights-in-the-scary-forest
+
+Merge Fruits: Watermellon
+https://playgama.com/game/merge-fruits-watermellon
+https://playgama.com/export/game/merge-fruits-watermellon
+https://yandex.ru/games/app/271479
+
+Merge Bus Sort: 2048!
+https://playgama.com/game/merge-bus-sort-2048
+https://playgama.com/export/game/merge-bus-sort-2048
+
+2048 Block Blast
+https://playgama.com/game/2048-block-blast
+https://playgama.com/export/game/2048-block-blast
+
+SMod: Sandbox in Backrooms
+https://playgama.com/game/smod-sandbox-in-backrooms
+https://playgama.com/export/game/smod-sandbox-in-backrooms
+https://yandex.ru/games/app/335063
+
+Block Puzzle: Connect Wooden Blocks!
+https://playgama.com/game/block-puzzle-connect-wooden-blocks
+https://playgama.com/export/game/block-puzzle-connect-wooden-blocks
+https://yandex.ru/games/app/301614
+
+Merge Cubes 2048 3D
+https://playgama.com/game/merge-cubes-2048-3d
+https://playgama.com/export/game/merge-cubes-2048-3d
+https://yandex.ru/games/app/258420
+
+Sort Christmas Toys
+https://playgama.com/game/sort-christmas-toys
+https://playgama.com/export/game/sort-christmas-toys
+
+Merge Balls: Christmas Puzzles!
+https://playgama.com/game/merge-balls-christmas-puzzles
+https://playgama.com/export/game/merge-balls-christmas-puzzles
+https://yandex.ru/games/app/282262
 
 Merge Cone
-https://yandex.ru/games/developer/92985#app=447180
-https://s3.eponesh.com/games/22395/v2/
-
-Puzzle Picture
-https://yandex.ru/games/developer/92985#app=485723
-https://s3.eponesh.com/games/25932/v6/
-
-Boom Chain
-https://html5.gamemonetize.co/mnuyp439756qtqw4s8qoen0hx1dcyzia/
-
-Fashion Princess
-https://playgama.com/export/game/fashion-princess--dress-up-for-girls-e00c-1
-
+https://yandex.ru/games/app/447180
